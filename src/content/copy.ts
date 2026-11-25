@@ -62,17 +62,6 @@ export const LANDING = {
     how: ['Respondes unas preguntas', 'Eliges día y hora', 'Tienes a la mano tus estudios'],
   },
 
-  fit: {
-    title: 'Esto no es para todos.',
-    sub: 'Solo alrededor del 20% de los perfiles pasa a la evaluación.',
-    yes: [
-      'Tienes más de 40 años y una condición que no se resuelve.',
-      'Ya probaste otras opciones y piensas en una terapia regenerativa.',
-      'Quieres claridad antes de invertir.',
-    ],
-    no: ['Buscas una solución mágica o rápida.', 'Quieres dejar de lado a tu médico.'],
-  },
-
   closing: {
     title: 'Primero entender. Después decidir.',
     sign: `${PERSON_NAME} · Fundador de Power House Biotech`,
@@ -114,7 +103,7 @@ export const VIDEO = {
   sub: 'Mira el video completo. Al final puedes responder unas preguntas y agendar tu consulta.',
   lockText: 'El botón se habilita en',
   cta: 'Agendar mi consulta',
-  trust: 'Videollamada informativa · Solo alrededor del 20% de los perfiles pasa a la evaluación',
+  trust: 'Videollamada informativa',
 }
 
 // ── Cualificación (las preguntas están en utils/qualification.ts) ─────────────

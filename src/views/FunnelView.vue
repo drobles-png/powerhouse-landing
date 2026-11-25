@@ -171,22 +171,6 @@ onBeforeUnmount(() => {
       </div>
     </section>
 
-    <!-- 3 · PARA QUIÉN ES -->
-    <section class="fit" aria-labelledby="fit-title">
-      <div class="wrap">
-        <h2 id="fit-title" class="fit__title reveal">{{ LANDING.fit.title }}</h2>
-        <p class="fit__sub reveal">{{ LANDING.fit.sub }}</p>
-        <div class="fit__cols">
-          <ul class="fit__list reveal" role="list" aria-label="Es para ti si">
-            <li v-for="y in LANDING.fit.yes" :key="y"><i class="fa-solid fa-check" aria-hidden="true"></i>{{ y }}</li>
-          </ul>
-          <ul class="fit__list fit__list--no reveal" role="list" aria-label="No es para ti si">
-            <li v-for="n in LANDING.fit.no" :key="n"><i class="fa-solid fa-xmark" aria-hidden="true"></i>{{ n }}</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
     <TestimonialsSection />
 
     <!-- 4 · CIERRE -->
@@ -635,68 +619,6 @@ $ease-out: cubic-bezier(0.22, 1, 0.36, 1);
     margin-top: 32px;
     color: $ink-on-dark-muted;
     font-size: 0.95rem;
-  }
-}
-
-// ── 3 · Para quién es ─────────────────────────────────────────────────────────
-.fit {
-  padding: 88px 0;
-
-  &__title {
-    font-size: clamp(1.8rem, 5vw, 2.8rem);
-  }
-
-  &__sub {
-    margin-top: 10px;
-    color: $ink-muted;
-    font-size: 1.05rem;
-  }
-
-  &__cols {
-    display: grid;
-    gap: 8px;
-    margin-top: 32px;
-
-    @media (min-width: 860px) {
-      grid-template-columns: 1.3fr 1fr;
-      gap: 48px;
-    }
-  }
-
-  &__list {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-
-    li {
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-      padding: 14px 0;
-      border-bottom: 1px solid $line;
-    }
-
-    i {
-      flex: none;
-      display: grid;
-      place-items: center;
-      width: 24px;
-      height: 24px;
-      margin-top: 2px;
-      border-radius: 50%;
-      background: $primary-soft;
-      color: $primary;
-      font-size: 0.75rem;
-    }
-
-    &--no {
-      color: $ink-muted;
-
-      i {
-        background: $raised;
-        color: $ink-muted;
-      }
-    }
   }
 }
 
