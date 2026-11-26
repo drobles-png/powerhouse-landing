@@ -171,6 +171,28 @@ onBeforeUnmount(() => {
       </div>
     </section>
 
+    <!-- 3 · QUIÉN SOY -->
+    <section class="about" aria-labelledby="about-title">
+      <div class="wrap about__inner">
+        <img
+          class="about__photo reveal"
+          :src="LANDING.about.photo"
+          :alt="LANDING.about.name"
+          width="800"
+          height="1064"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="about__text">
+          <p class="about__eyebrow reveal">{{ LANDING.about.eyebrow }}</p>
+          <h2 id="about-title" class="about__name reveal">{{ LANDING.about.name }}</h2>
+          <p class="about__role reveal">{{ LANDING.about.role }}</p>
+          <p v-for="p in LANDING.about.paragraphs" :key="p" class="about__p reveal">{{ p }}</p>
+          <blockquote class="about__quote reveal">{{ LANDING.about.quote }}</blockquote>
+        </div>
+      </div>
+    </section>
+
     <TestimonialsSection />
 
     <!-- 4 · CIERRE -->
@@ -619,6 +641,70 @@ $ease-out: cubic-bezier(0.22, 1, 0.36, 1);
     margin-top: 32px;
     color: $ink-on-dark-muted;
     font-size: 0.95rem;
+  }
+}
+
+// ── 3 · Quién soy ─────────────────────────────────────────────────────────────
+.about {
+  padding: 88px 0;
+  background: $raised;
+  color: $ink;
+
+  &__inner {
+    display: grid;
+    gap: 40px;
+    align-items: center;
+
+    @media (min-width: 860px) {
+      grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+      gap: 64px;
+    }
+  }
+
+  &__photo {
+    width: 100%;
+    max-width: 440px;
+    height: auto;
+    margin: 0 auto;
+    // la foto tiene fondo blanco: se funde con la sección y el trazo de marca la ancla abajo
+    border-bottom: 4px solid transparent;
+    border-image: $brand-gradient 1;
+  }
+
+  &__eyebrow {
+    @include eyebrow;
+    color: $primary;
+  }
+
+  &__name {
+    margin-top: 8px;
+    font-size: clamp(1.8rem, 5vw, 2.8rem);
+  }
+
+  &__role {
+    margin-top: 4px;
+    color: $ink-muted;
+    font-weight: 500;
+  }
+
+  &__p {
+    margin-top: 20px;
+    max-width: 56ch;
+    color: $ink-muted;
+    font-size: 1.05rem;
+    line-height: 1.7;
+  }
+
+  &__quote {
+    margin: 28px 0 0;
+    padding-left: 18px;
+    border-left: 4px solid transparent;
+    border-image: $brand-gradient 1;
+    font-family: $font-display;
+    font-size: clamp(1.25rem, 3vw, 1.6rem);
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
   }
 }
 

@@ -62,6 +62,19 @@ export const LANDING = {
     how: ['Respondes unas preguntas', 'Eliges día y hora', 'Tienes a la mano tus estudios'],
   },
 
+  // Quién soy: frases del VSL (Juan Román se presenta y habla de su padre)
+  about: {
+    eyebrow: 'Quién soy',
+    name: PERSON_NAME,
+    role: `Fundador de ${BRAND_NAME}`,
+    photo: '/juan-roman.webp',
+    paragraphs: [
+      'No soy médico. Soy investigador y emprendedor en el sector salud, y llevo años trabajando junto a equipos médicos en medicina regenerativa.',
+      'Mi padre, el doctor Juan Antonio Garza Quintanilla, dedicó su vida a la medicina regenerativa. Crecí viendo lo que pasa cuando se decide bien, y también lo que pasa cuando se decide a ciegas.',
+    ],
+    quote: 'No vendemos tratamientos. Lo que ofrecemos es criterio.',
+  },
+
   closing: {
     title: 'Primero entender. Después decidir.',
     sign: `${PERSON_NAME} · Fundador de Power House Biotech`,

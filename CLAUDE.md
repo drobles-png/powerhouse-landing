@@ -8,7 +8,7 @@ Sin pago. Oferta: Consulta Informativa de Evaluación de Viabilidad Regenerativa
 
 ## Diseño
 Corta y con poco texto (pedido de David): hero con video → qué te llevas de la consulta (3 puntos +
-cómo se agenda) → cierre "Primero entender. Después decidir.".
+cómo se agenda) → quién soy (foto de Juan + frases del VSL) → cierre "Primero entender. Después decidir.".
 Recurso propio: el degradado del logo PHB (navy → aqua) como trazo bajo el hero y en los números.
 Títulos Helvetica, textos Poppins (ficha). Colores en `src/styles/tokens.scss`.
 `.reveal` solo en elementos sin `:class` dinámico (Vue borra `is-in` al reescribir la clase).
@@ -20,7 +20,6 @@ No califica: `edad=menos_40`, `condicion=solo_info`, `medico=dejar_medico`, `inv
 
 ## Pendientes
 - Meta Pixel ID + token CAPI (lo tiene David)
-- Foto de Juan Román: lista en `public/vsl-poster.webp`
 - Logo en PNG/SVG con fondo transparente (el actual es recorte del JPG)
 - País por defecto del teléfono: puse MX, confirmar
 - Legales: razón social, RUC/RFC, ciudad, correo (`LEGAL`)
