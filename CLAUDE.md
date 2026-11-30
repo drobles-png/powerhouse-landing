@@ -17,6 +17,12 @@ Títulos Helvetica, textos Poppins (ficha). Colores en `src/styles/tokens.scss`.
 Cada lead va por `/api/lead` (plantilla c8b7935): GHL primero con reintentos y Meta (CAPI) solo si GHL respondió OK, mismo `event_id` que el Pixel. ViewContent sigue por `/api/capi`. `pixelUserData` (coincidencias avanzadas) se llama antes del envío del registro.
 Pruebas locales en el puerto 5174.
 
+## GHL (subcuenta P62nq2IVqxaQbOrD3P1R)
+Snapshot de Bakano: workflows `OBTENER CONTACTO | funnel Bakano` y `OBTENER CUALIFICACIÓN | funnel Bakano` (el nombre se deja así a propósito), pipeline `Funnel VSL`, campo FB clid. Fuente `Funnel VSL Power House`.
+Create contact **sin mapeo de País**: la landing manda "México" y GHL no crea el contacto (30-nov-2026). La API de workflows está bloqueada (403).
+Probado 30-nov-2026 con `--mode ghl`: un contacto, 3 notas, etiquetas de cada etapa, FB clid y oportunidad en Agendó llamada.
+GHL muestra la hora de México (1 h menos que Ecuador).
+
 ## Cualificación (`src/utils/qualification.ts`)
 edad · condicion · medico · inversion + abierta (caso, tratamientos probados, qué espera lograr).
 No califica: `edad=menos_40`, `condicion=solo_info`, `medico=dejar_medico`, `inversion=no_puede`
@@ -25,7 +31,6 @@ No califica: `edad=menos_40`, `condicion=solo_info`, `medico=dejar_medico`, `inv
 ## Pendientes
 - Meta Pixel ID + token CAPI (lo tiene David)
 - Logo en PNG/SVG con fondo transparente (el actual es recorte del JPG)
-- País por defecto del teléfono: puse MX, confirmar
 - Legales: razón social, RUC/RFC, ciudad, correo (`LEGAL`)
 - Confirmar la regla de cualificación
 
