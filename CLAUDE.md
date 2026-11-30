@@ -13,6 +13,10 @@ Recurso propio: el degradado del logo PHB (navy → aqua) como trazo bajo el her
 Títulos Helvetica, textos Poppins (ficha). Colores en `src/styles/tokens.scss`.
 `.reveal` solo en elementos sin `:class` dinámico (Vue borra `is-in` al reescribir la clase).
 
+## Envíos
+Cada lead va por `/api/lead` (plantilla c8b7935): GHL primero con reintentos y Meta (CAPI) solo si GHL respondió OK, mismo `event_id` que el Pixel. ViewContent sigue por `/api/capi`. `pixelUserData` (coincidencias avanzadas) se llama antes del envío del registro.
+Pruebas locales en el puerto 5174.
+
 ## Cualificación (`src/utils/qualification.ts`)
 edad · condicion · medico · inversion + abierta (caso, tratamientos probados, qué espera lograr).
 No califica: `edad=menos_40`, `condicion=solo_info`, `medico=dejar_medico`, `inversion=no_puede`
