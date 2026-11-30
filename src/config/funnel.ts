@@ -28,10 +28,10 @@ export const GHL_CONTACT_WEBHOOK =
   'https://services.leadconnectorhq.com/hooks/P62nq2IVqxaQbOrD3P1R/webhook-trigger/yOdeNEYgW6o13LDq88Jl' // "obtener contacto"
 export const GHL_QUALIFICATION_WEBHOOK =
   'https://services.leadconnectorhq.com/hooks/P62nq2IVqxaQbOrD3P1R/webhook-trigger/SvHGLIEQhgioWSK0fbex' // "obtener cualificación"
-export const GHL_BOOKING_CALENDAR = 'https://api.leadconnectorhq.com/widget/booking/Pt4IJuFRDFG2EsbVaZsR' // URL del src del iframe del código de inserción
+export const GHL_BOOKING_CALENDAR = 'https://api.leadconnectorhq.com/widget/booking/iPxyK7qdDdc5ymP33DIR' // URL del src del iframe del código de inserción
 // Id del iframe en formato del código de inserción de GHL (<calendarId>_<timestamp>);
 // form_embed.js lo usa para el alto automático. Cópialo del embed que manda el cliente.
-export const GHL_BOOKING_FRAME_ID = 'ccQ5gzARdfxHFoGrza5E_1794516763240'
+export const GHL_BOOKING_FRAME_ID = 'iPxyK7qdDdc5ymP33DIR_1796071353482'
 
 // ── Imágenes ──────────────────────────────────────────────────────────────────
 // Portada del video en la landing (foto de quien habla). URL de Cloudinary (f_auto,q_auto,w_1200).
