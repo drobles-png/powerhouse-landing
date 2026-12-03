@@ -15,7 +15,7 @@ Títulos Helvetica, textos Poppins (ficha). Colores en `src/styles/tokens.scss`.
 
 ## Envíos
 Cada lead va por `/api/lead` (plantilla c8b7935): GHL primero con reintentos y Meta (CAPI) solo si GHL respondió OK, mismo `event_id` que el Pixel. ViewContent sigue por `/api/capi`. `pixelUserData` (coincidencias avanzadas) se llama antes del envío del registro.
-Pruebas locales en el puerto 5174.
+Pruebas locales en el puerto 5175 (el 5174 lo usa otra landing).
 
 ## GHL (subcuenta P62nq2IVqxaQbOrD3P1R)
 Snapshot de Bakano: workflows `OBTENER CONTACTO | funnel Bakano` y `OBTENER CUALIFICACIÓN | funnel Bakano` (el nombre se deja así a propósito), pipeline `Funnel VSL`, campo FB clid. Fuente `Funnel VSL Power House`.
@@ -24,7 +24,7 @@ Probado 30-nov-2026 con `--mode ghl`: un contacto, 3 notas, etiquetas de cada et
 GHL muestra la hora de México (1 h menos que Ecuador).
 
 ## Cualificación (`src/utils/qualification.ts`)
-edad · condicion · medico · inversion + abierta (caso, tratamientos probados, qué espera lograr).
+edad · condicion · conocimiento (no descalifica) · medico · inversion + abierta (caso, tratamientos probados, qué espera lograr).
 No califica: `edad=menos_40`, `condicion=solo_info`, `medico=dejar_medico`, `inversion=no_puede`
 (sale del "no es para ti" del VSL). **Confirmar con el cliente.**
 

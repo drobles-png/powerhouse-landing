@@ -8,6 +8,7 @@
   {"click": "[data-cta=calificar]"},
   {"click": "label:has(input[value=de_40_a_55])"},
   {"click": "label:has(input[value=mas_3])"},
+  {"click": "label:has(input[value=conoce_poco])"},
   {"click": "label:has(input[value=con_medico])"},
   {"click": "label:has(input[value=puede_invertir])"},
   {"fill": {"[data-field=objetivo]": "Tengo dolor de rodilla hace cinco años, probé infiltraciones y fisioterapia sin cambios y quiero saber si me sirve"}},

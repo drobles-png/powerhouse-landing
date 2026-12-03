@@ -43,6 +43,16 @@ export const QUESTIONS = [
     ],
   },
   {
+    key: 'conocimiento',
+    title: '¿Qué tanto conoces acerca de la medicina regenerativa, las células madre, exosomas y sus beneficios biológicos?',
+    noteLabel: 'Conocimiento de medicina regenerativa',
+    options: [
+      { value: 'no_conoce', label: 'No he escuchado nada al respecto, estoy buscando nuevas alternativas' },
+      { value: 'conoce_poco', label: 'He escuchado poco pero estoy muy interesado en conocer más al respecto' },
+      { value: 'ya_recibio', label: 'Ya he recibido tratamientos similares pero no he visto una diferencia significativa en mi salud' },
+    ],
+  },
+  {
     key: 'medico',
     title: '¿Cómo es tu relación con tu médico tratante?',
     noteLabel: 'Médico tratante',
