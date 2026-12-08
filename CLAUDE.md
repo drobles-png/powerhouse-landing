@@ -29,7 +29,7 @@ No califica: `edad=menos_40`, `condicion=solo_info`, `medico=dejar_medico`, `inv
 (sale del "no es para ti" del VSL). **Confirmar con el cliente.**
 
 ## Pendientes
-- Meta: Pixel 4506500926256505 + CAPI puestos (8-dic-2026). El Pixel suprime CompleteRegistration y Lead ("restricted event", cuenta de salud); Schedule y ViewContent sí salen. Quitar META_CAPI_TEST_EVENT_CODE de Vercel al terminar la prueba.
+- Meta: Pixel 4506500926256505 + CAPI puestos (8-dic-2026). El dataset está en categoría restringida "Salud y bienestar": en Probar eventos solo se procesa ViewContent; CompleteRegistration, Lead y Schedule los suprime Meta (no es error de código). Código de prueba ya quitado. Falta agregar powerhouse-biotech-lng.vercel.app a dominios autorizados.
 - Logo en PNG/SVG con fondo transparente (el actual es recorte del JPG)
 - Legales: razón social, RUC/RFC, ciudad, correo (`LEGAL`)
 - Confirmar la regla de cualificación
