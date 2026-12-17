@@ -178,8 +178,8 @@ onBeforeUnmount(() => {
           class="about__photo reveal"
           :src="LANDING.about.photo"
           :alt="LANDING.about.name"
-          width="800"
-          height="1064"
+          width="880"
+          height="1100"
           loading="lazy"
           decoding="async"
         />
@@ -188,6 +188,12 @@ onBeforeUnmount(() => {
           <h2 id="about-title" class="about__name reveal">{{ LANDING.about.name }}</h2>
           <p class="about__role reveal">{{ LANDING.about.role }}</p>
           <p v-for="p in LANDING.about.paragraphs" :key="p" class="about__p reveal">{{ p }}</p>
+          <dl class="about__stats reveal">
+            <div v-for="s in LANDING.about.stats" :key="s.label">
+              <dt>{{ s.label }}</dt>
+              <dd>{{ s.value }}</dd>
+            </div>
+          </dl>
           <blockquote class="about__quote reveal">{{ LANDING.about.quote }}</blockquote>
         </div>
       </div>
@@ -439,17 +445,24 @@ $ease-out: cubic-bezier(0.22, 1, 0.36, 1);
     }
   }
 
-  // Foto con fondo blanco: multiply la funde con el fondo celeste de la tarjeta
+  // Foto de la masterclass a sangre: Juan queda a la derecha, la pared clara a la izquierda lleva el texto
   &__poster {
     position: absolute;
-    right: -4%;
-    bottom: 0;
+    top: 0;
+    left: 0;
+    // más ancha que la tarjeta: empuja a Juan a la derecha y libera espacio para la cita
+    width: 125%;
+    max-width: none;
     height: 100%;
-    width: auto;
-    max-width: 62%;
     object-fit: cover;
-    object-position: top;
-    mix-blend-mode: multiply;
+    object-position: center 25%;
+  }
+  // velo claro a la izquierda para que la cita se lea sobre la foto
+  &--photo::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(#fff, 0.82) 0%, rgba(#fff, 0.55) 38%, transparent 62%);
   }
 
   &__quote {
@@ -540,7 +553,11 @@ $ease-out: cubic-bezier(0.22, 1, 0.36, 1);
     right: 46%;
     color: $brand-navy;
   }
+  // la cita ocupa varias líneas: el play va abajo a la derecha, sobre el saco de Juan
   &--photo &__play {
+    left: auto;
+    right: 24px;
+    bottom: 24px;
     background: $primary;
     color: #fff;
 
@@ -666,9 +683,39 @@ $ease-out: cubic-bezier(0.22, 1, 0.36, 1);
     max-width: 440px;
     height: auto;
     margin: 0 auto;
-    // la foto tiene fondo blanco: se funde con la sección y el trazo de marca la ancla abajo
-    border-bottom: 4px solid transparent;
-    border-image: $brand-gradient 1;
+    border-radius: 24px;
+    box-shadow: 0 30px 60px -24px rgba($brand-navy, 0.35);
+  }
+
+  &__stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin: 28px 0 0;
+
+    // el número se ve arriba, pero en el HTML va después de su etiqueta (dt → dd)
+    > div {
+      display: flex;
+      flex-direction: column-reverse;
+      padding-top: 12px;
+      border-top: 3px solid transparent;
+      border-image: $brand-gradient 1;
+    }
+
+    dd {
+      margin: 0;
+      font-family: $font-display;
+      font-size: clamp(1.8rem, 5vw, 2.4rem);
+      font-weight: 700;
+      line-height: 1;
+      color: $brand-navy;
+    }
+
+    dt {
+      margin-top: 6px;
+      color: $ink-muted;
+      font-size: 0.85rem;
+    }
   }
 
   &__eyebrow {

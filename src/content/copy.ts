@@ -62,15 +62,23 @@ export const LANDING = {
     how: ['Respondes unas preguntas', 'Eliges día y hora', 'Tienes a la mano tus estudios'],
   },
 
-  // Quién soy: frases del VSL (Juan Román se presenta y habla de su padre)
+  // Quién soy: frases del VSL + juanromangarza.com (propósito, legado, cifras)
   about: {
     eyebrow: 'Quién soy',
     name: PERSON_NAME,
-    role: `Fundador de ${BRAND_NAME}`,
+    role: `Estratega · Investigador · Fundador de ${BRAND_NAME}`,
     photo: '/juan-roman.webp',
     paragraphs: [
       'No soy médico. Soy investigador y emprendedor en el sector salud, y llevo años trabajando junto a equipos médicos en medicina regenerativa.',
-      'Mi padre, el doctor Juan Antonio Garza Quintanilla, dedicó su vida a la medicina regenerativa. Crecí viendo lo que pasa cuando se decide bien, y también lo que pasa cuando se decide a ciegas.',
+      'Durante años me hice una pregunta: ¿por qué algunas personas recuperan su salud y otras siguen deteriorándose? Buscar esa respuesta me llevó a estudiar la biología del envejecimiento, los biomarcadores y la medicina regenerativa.',
+      'Mi padre, el doctor Juan Antonio Garza Quintanilla, dedicó su vida a la medicina regenerativa. De él aprendí que la medicina no empieza con tratamientos: empieza escuchando.',
+      'Hoy impulso Eternal Medical Center, Power House Biotech y programas de educación e investigación en longevidad.',
+    ],
+    // Cifras de juanromangarza.com
+    stats: [
+      { value: '15+', label: 'años de experiencia' },
+      { value: '15K+', label: 'pacientes acompañados' },
+      { value: '100K+', label: 'estudios clínicos analizados' },
     ],
     quote: 'No vendemos tratamientos. Lo que ofrecemos es criterio.',
   },
